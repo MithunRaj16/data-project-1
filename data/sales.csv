@@ -1,0 +1,6 @@
+order_id,customer_name,order_date,amount,region
+1,Alice,2024-01-01,2500,South
+2,Bob,2024-01-02,1800,North
+3,Charlie,2024-01-03,,East
+4,Alice,2024-01-01,2500,South
+5,David,2024-01-05,3000,West
